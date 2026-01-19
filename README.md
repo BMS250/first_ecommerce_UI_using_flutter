@@ -1,24 +1,27 @@
-# Flutter E-Commerce App 🛍️📱
+# Flutter E-Commerce UI App 🎨🛍️
 
-A Flutter-based e-commerce application that consumes a REST API to display products, categories, and product details. The app includes a **Splash Screen**, **Sign In**, and **Sign Up** views with smooth navigation and proper state handling. Users can browse items, explore categories, view detailed product information, and experience a clean, structured shopping flow.
+A Flutter UI-focused e-commerce application showcasing **modern layouts** and **reusable components**. The app includes **Splash**, **Sign In**, and **Sign Up** screens designed with **consistent theming** and **responsive design**. It focuses on **clean visuals**, **smooth navigation**, and a **scalable UI architecture**, without any backend integration.
 
 ---
 
 ## ✨ Features
 
-- **Splash Screen** for branding and loading flow  
-- **Authentication UI (Simulation)**
+- **Splash Screen** with branding and loading animation
+- **Authentication UI Screens**
   - Sign In
   - Sign Up
-- **REST API Integration**
-  - Fetch products and categories dynamically
-- **Product Browsing**
-  - View all products
-  - Browse by category
-- **Product Details Screen**
-  - View images, price, and description
-- **Smooth Navigation & State Handling**
-- **Responsive & Organized UI**
+- **Modern E-Commerce UI**
+  - Product listings
+  - Product cards
+  - Category sections
+- **Reusable Components**
+  - Buttons, cards, inputs, and layouts
+- **Consistent Theming**
+  - Colors, fonts, and spacing
+- **Responsive Design**
+  - Adapts to different screen sizes
+- **Smooth Navigation**
+  - Clean screen transitions
 
 ---
 
