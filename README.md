@@ -1,16 +1,27 @@
-# ecommerce
+# Flutter E-Commerce App 🛍️📱
 
-A new Flutter project.
+A Flutter-based e-commerce application that consumes a REST API to display products, categories, and product details. The app includes a **Splash Screen**, **Sign In**, and **Sign Up** views with smooth navigation and proper state handling. Users can browse items, explore categories, view detailed product information, and experience a clean, structured shopping flow.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- **Splash Screen** for branding and loading flow  
+- **Authentication UI (Simulation)**
+  - Sign In
+  - Sign Up
+- **REST API Integration**
+  - Fetch products and categories dynamically
+- **Product Browsing**
+  - View all products
+  - Browse by category
+- **Product Details Screen**
+  - View images, price, and description
+- **Smooth Navigation & State Handling**
+- **Responsive & Organized UI**
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🎥 Demo Video
+
+[![Watch the demo video](https://img.youtube.com/vi/r5RE7r8nE7A/0.jpg)](https://youtube.com/shorts/r5RE7r8nE7A)
